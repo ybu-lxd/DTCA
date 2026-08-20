@@ -1,3 +1,5 @@
+
+
 # Precipitation Nowcasting Using Diffusion Transformer with Causal Attention
 
 
@@ -14,9 +16,10 @@ We provide a simple sampling interface, Pre-trained weights can be obtained from
 python sample.py
 ```
 
+Note: `sample.py` requires a CUDA device.
+
 ## To Do
 
 - [ ] Provide clean training code
 - [x] Provide clean sampling code
 - [ ] Provide operating environment
-
